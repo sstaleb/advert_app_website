@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-allow-mobile>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdVert - Download the app</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gAq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38e1ee"/><stop offset="1" stop-color="#a58bff"/></linearGradient></defs></svg>
+<div class="mobwrap">
+  <img src="assets/logo-big.png" alt="AdVert" style="width:110px;filter:drop-shadow(0 8px 24px rgba(255,154,31,.4))">
+  <h1 style="margin:6px 0 16px;font-size:38px;font-style:italic;letter-spacing:-1px">Ad<span style="color:var(--orange)">Vert</span></h1>
+  <div class="panel" style="text-align:left">
+    <h2 style="margin-top:0">The browser version is for computers</h2>
+    <p class="muted">This website works on computers (laptop or desktop). To use AdVert on your phone, download the app. It is free.</p>
+    <p><b>Android:</b> download the app from one of these places:</p>
+    <div style="display:grid;gap:10px">
+      <a class="btn lg uptodown" data-dl="UPTODOWN_URL"><svg viewBox="0 0 64 64" class="brand-i"><defs><linearGradient id="ub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a84ff"/><stop offset="1" stop-color="#27d2ff"/></linearGradient></defs><path d="M32 3l15 15-15 15L17 18z" fill="url(#ub)"/><path d="M32 29l15 15-15 15L17 44z" fill="url(#ub)" opacity=".85"/><path d="M32 18v22M23 32l9 9 9-9" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download on Uptodown</span></a>
+      <a class="btn lg" data-dl="GITHUB_URL"><svg viewBox="0 0 24 24" class="brand-i" fill="#fff"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>Download on GitHub</span></a>
+      <a class="btn lg aqua" data-dl="APK_URL"><svg viewBox="0 0 24 24" class="brand-i" fill="none" stroke="#06222e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>Download APK from this website</span></a>
+    </div>
+    <p class="muted small" style="margin-top:14px"><b>iPhone:</b> there is no iPhone app yet. You can open this website from a computer.</p>
+  </div>
+  <p class="muted small" style="margin-top:18px"><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="refund.html">Refunds</a></p>
+</div>
+<script src="js/app-config.js"></script>
+<script>
+(function () {
+  var C = window.AV_CONFIG;
+  document.querySelectorAll('[data-dl]').forEach(function (a) {
+    var url = C[a.getAttribute('data-dl')], l = a.querySelector('span');
+    if (url) { a.href = url; } else { a.removeAttribute('href'); a.style.opacity = '.6'; if (l) l.textContent = l.textContent.replace(/^Download( APK)?( from this website| on )?/, '').trim() + ' - coming soon'; }
+  });
+})();
+</script>
+</body>
+</html>
