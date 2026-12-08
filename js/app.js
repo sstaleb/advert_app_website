@@ -391,7 +391,7 @@
     el.className = 'foot-bar';
     el.innerHTML = '<div class="in2"><a class="brand" href="index.html"><img src="assets/logo.png" alt="" style="width:34px;height:34px"><span>Ad<b>Vert</b></span></a>' +
       '<span class="muted small">Discover. Connect. Enjoy.</span>' +
-      '<nav><a href="index.html">Home</a><a href="search.html">Categories</a><a href="publish.html">Publish Ad</a><a href="download.html">Download</a>' +
+      '<nav><a href="index.html">Home</a><a href="search.html">Categories</a><a href="publish.html">Publish Ad</a><a href="download.html">Download</a><a href="pricing.html">Pricing</a>' +
       '<a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:' + esc(C.SUPPORT_EMAIL) + '">Contact</a></nav>' +
       '<span class="muted small">&copy; 2026 AdVert. All rights reserved.</span></div>';
   };
